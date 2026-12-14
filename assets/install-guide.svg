@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="app" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8ECBFF"/>
+      <stop offset="1" stop-color="#2F74C0"/>
+    </linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0B3A5C" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="340" rx="18" fill="#F6F8FB"/>
+
+  <!-- 步骤 1：拖入应用程序 -->
+  <g>
+    <rect x="24" y="20" width="288" height="232" rx="14" fill="#FFFFFF" stroke="#E4EAF1"/>
+    <circle cx="48" cy="52" r="13" fill="#0B3A5C"/>
+    <text x="48" y="57" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">1</text>
+    <text x="70" y="57" font-size="15.5" font-weight="600" fill="#0B3A5C">拖入「应用程序」</text>
+
+    <rect x="60" y="104" width="92" height="76" rx="10" fill="#FFFFFF" stroke="#C9D6E2" stroke-width="1.4" stroke-dasharray="5 4"/>
+    <rect x="86" y="120" width="40" height="40" rx="9" fill="url(#app)"/>
+    <path d="M98 140.5l7.5 7.5L114 133" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path d="M164 142h30" stroke="#3E6F96" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M188 135l8 7-8 7" fill="none" stroke="#3E6F96" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path d="M210 120h30a6 6 0 0 1 6 6v4h36a8 8 0 0 1 8 8v30a8 8 0 0 1-8 8h-64a8 8 0 0 1-8-8v-40a8 8 0 0 1 8-8z" fill="#F7D68F" stroke="#DDB15C" stroke-width="1.6"/>
+
+    <text x="44" y="226" font-size="12.5" fill="#5F7080">打开 dmg，把 Daily 拖到「应用程序」</text>
+  </g>
+
+  <!-- 步骤 2：右键打开 -->
+  <g>
+    <rect x="336" y="20" width="288" height="232" rx="14" fill="#FFFFFF" stroke="#E4EAF1"/>
+    <circle cx="360" cy="52" r="13" fill="#0B3A5C"/>
+    <text x="360" y="57" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">2</text>
+    <text x="382" y="57" font-size="15.5" font-weight="600" fill="#0B3A5C">右键 → 打开</text>
+
+    <rect x="364" y="112" width="54" height="54" rx="12" fill="url(#app)"/>
+    <path d="M378 139l7 7 14-15" fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g filter="url(#sh)">
+      <rect x="432" y="102" width="132" height="96" rx="10" fill="#FFFFFF" stroke="#DCE4EC"/>
+      <rect x="432" y="102" width="132" height="32" rx="10" fill="#1F7AC0"/>
+      <rect x="432" y="124" width="132" height="10" fill="#1F7AC0"/>
+      <text x="448" y="123" font-size="12.5" font-weight="600" fill="#FFFFFF">打开</text>
+      <text x="448" y="159" font-size="12" fill="#34495E">显示包内容</text>
+      <text x="448" y="184" font-size="12" fill="#34495E">移到废纸篓</text>
+    </g>
+
+    <path d="M424 116l10 24 4-9 9-4z" fill="#FFFFFF" stroke="#22374A" stroke-width="1.6" stroke-linejoin="round"/>
+
+    <text x="356" y="226" font-size="12.5" fill="#5F7080">在 Daily 图标上右键，菜单里选「打开」</text>
+  </g>
+
+  <!-- 步骤 3：再次确认 -->
+  <g>
+    <rect x="648" y="20" width="288" height="232" rx="14" fill="#FFFFFF" stroke="#E4EAF1"/>
+    <circle cx="672" cy="52" r="13" fill="#0B3A5C"/>
+    <text x="672" y="57" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">3</text>
+    <text x="694" y="57" font-size="15.5" font-weight="600" fill="#0B3A5C">再点一次「打开」</text>
+
+    <g filter="url(#sh)">
+      <rect x="676" y="98" width="208" height="106" rx="12" fill="#FBFCFE" stroke="#DCE4EC"/>
+      <rect x="692" y="114" width="20" height="20" rx="5" fill="url(#app)"/>
+      <path d="M697 124l3 3 6-6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="720" y="122" font-size="12.5" font-weight="600" fill="#22374A">Daily</text>
+      <text x="692" y="150" font-size="11" fill="#4A5A6A">「Daily」无法打开，因为 Apple</text>
+      <text x="692" y="166" font-size="11" fill="#4A5A6A">无法验证它是否包含恶意软件。</text>
+      <rect x="772" y="176" width="46" height="22" rx="6" fill="#EDF1F5"/>
+      <text x="795" y="191" text-anchor="middle" font-size="11" fill="#4A5A6A">取消</text>
+      <rect x="826" y="176" width="46" height="22" rx="6" fill="#1F7AC0"/>
+      <text x="849" y="191" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">打开</text>
+    </g>
+
+    <text x="668" y="226" font-size="12.5" fill="#5F7080">确认后即可正常使用，之后双击就能开</text>
+  </g>
+
+  <!-- 兜底说明 -->
+  <g>
+    <rect x="24" y="268" width="912" height="54" rx="12" fill="#0B2C44"/>
+    <text x="44" y="291" font-size="12" fill="#E8F1FA">没有「打开」按钮？打开「系统设置 → 隐私与安全性」，在底部找到 Daily，点「仍要打开」</text>
+    <text x="44" y="310" font-size="11.5" fill="#9FC4DE" font-family="'SF Mono', Menlo, monospace">或终端执行：xattr -dr com.apple.quarantine "/Applications/Daily.app"</text>
+  </g>
+</svg>
